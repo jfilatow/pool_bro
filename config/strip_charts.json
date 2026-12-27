@@ -1,0 +1,219 @@
+{
+  "_schema_note": "Define any test-strip reference chart here. Coordinates (x_rels, y_rel, swatch_w_rel, swatch_h_rel) are normalized [0, 1] within the detected white chart bounding box.",
+  "baracuda": {
+    "name": "Baracuda 6-in-1",
+    "swatch_w_rel": 0.088,
+    "swatch_h_rel": 0.062,
+    "rows": [
+      {
+        "key": "TCl",
+        "label": "Total Chlorine (ppm)",
+        "y_rel": 0.095,
+        "values": [
+          0,
+          0.5,
+          1,
+          3,
+          5,
+          10
+        ],
+        "x_rels": [
+          0.245,
+          0.372,
+          0.5,
+          0.625,
+          0.752,
+          0.878
+        ]
+      },
+      {
+        "key": "FCl",
+        "label": "Free Chlorine (ppm)",
+        "y_rel": 0.222,
+        "values": [
+          0,
+          0.5,
+          1,
+          3,
+          5,
+          10
+        ],
+        "x_rels": [
+          0.245,
+          0.372,
+          0.5,
+          0.625,
+          0.752,
+          0.878
+        ]
+      },
+      {
+        "key": "pH",
+        "label": "pH",
+        "y_rel": 0.395,
+        "values": [
+          6.2,
+          6.8,
+          7.2,
+          7.8,
+          8.4,
+          9
+        ],
+        "x_rels": [
+          0.252,
+          0.378,
+          0.504,
+          0.628,
+          0.754,
+          0.88
+        ]
+      },
+      {
+        "key": "Alk",
+        "label": "Total Alkalinity (ppm)",
+        "y_rel": 0.558,
+        "values": [
+          0,
+          40,
+          80,
+          120,
+          180,
+          240
+        ],
+        "x_rels": [
+          0.258,
+          0.382,
+          0.508,
+          0.632,
+          0.756,
+          0.882
+        ]
+      },
+      {
+        "key": "CyA",
+        "label": "Cyanuric Acid (ppm)",
+        "y_rel": 0.692,
+        "values": [
+          0,
+          40,
+          100,
+          150,
+          250
+        ],
+        "x_rels": [
+          0.262,
+          0.386,
+          0.51,
+          0.634,
+          0.758
+        ]
+      },
+      {
+        "key": "TH",
+        "label": "Total Hardness (ppm)",
+        "y_rel": 0.858,
+        "values": [
+          0,
+          100,
+          250,
+          450,
+          800
+        ],
+        "x_rels": [
+          0.268,
+          0.392,
+          0.516,
+          0.64,
+          0.764
+        ]
+      }
+    ]
+  },
+  "aquachek": {
+    "name": "AquaChek 4-in-1",
+    "swatch_w_rel": 0.11,
+    "swatch_h_rel": 0.085,
+    "rows": [
+      {
+        "key": "pH",
+        "label": "pH",
+        "y_rel": 0.355,
+        "values": [
+          6.2,
+          6.8,
+          7.2,
+          7.8,
+          8.4
+        ],
+        "x_rels": [
+          0.22,
+          0.365,
+          0.51,
+          0.655,
+          0.79
+        ]
+      },
+      {
+        "key": "FCl",
+        "label": "Free Chlorine (ppm)",
+        "y_rel": 0.515,
+        "values": [
+          0,
+          0.5,
+          1,
+          3,
+          5,
+          10
+        ],
+        "x_rels": [
+          0.095,
+          0.255,
+          0.425,
+          0.585,
+          0.745,
+          0.895
+        ]
+      },
+      {
+        "key": "TA",
+        "label": "Total Alkalinity (ppm)",
+        "y_rel": 0.665,
+        "values": [
+          0,
+          40,
+          80,
+          120,
+          180,
+          240
+        ],
+        "x_rels": [
+          0.075,
+          0.24,
+          0.415,
+          0.585,
+          0.755,
+          0.905
+        ]
+      },
+      {
+        "key": "CyA",
+        "label": "Stabilizer / CYA (ppm)",
+        "y_rel": 0.81,
+        "values": [
+          0,
+          40,
+          100,
+          150,
+          300
+        ],
+        "x_rels": [
+          0.11,
+          0.3,
+          0.5,
+          0.695,
+          0.875
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,5 @@
+task_id,task_name,asset_id,frequency_days,last_completed_date,next_due_date,priority,instructions,notes
+MNT-001,Water strip test & balance check,EQ-003,3,2026-06-02,2026-06-05,high,Dip strip elbow-deep in middle of pool and run strip_reader.py + chemistry.py,Increase to every 2 days in peak heat
+MNT-002,Empty skimmer & pump lint baskets,EQ-001,7,2026-05-25,2026-06-01,medium,Turn off pump before opening lint pot; inspect O-ring,Check after storms
+MNT-003,Filter backwash & rinse,EQ-002,14,2026-05-24,2026-06-07,medium,Backwash 2 minutes then rinse 30 seconds when pressure rises +70 kPa,Log clean baseline pressure
+MNT-004,Inspect ioniser electrodes,EQ-003,30,2026-05-15,2026-06-14,medium,Check wear and scale buildup; never clean with steel brush,See manual

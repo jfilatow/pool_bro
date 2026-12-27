@@ -1,0 +1,4 @@
+contact_id,role,name,location,phone,email,website,notes
+CON-001,supplier,Example Pool Shop,Example Town,555-0100,orders@example.com,https://example.com/pool-shop,Local chemical and test strip supplier
+CON-002,technician,Example Pool Service,Example Town,555-0101,service@example.com,https://example.com/pool-service,Equipment repair and warranty service
+CON-003,manufacturer,Generic Sanitiser Support,Online,555-0102,support@example.com,https://example.com/sanitiser,Sanitiser warranty and spare parts

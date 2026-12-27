@@ -1,0 +1,5 @@
+cost_id,date,category,cost_type,item_id,description,quantity,unit,amount,supplier,approved_by_user,reported_to_accountant,accounting_ref,notes
+RC-0001,2026-05-20,chemicals,purchase,SUP-001,Liquid Chlorine 12.5% 15L drum,1,drum,18.00,Example Pool Shop,yes,yes,FIN-2026-051,Initial summer stock
+RC-0002,2026-05-20,chemicals,purchase,SUP-002,Dry Acid 3kg tub,1,tub,24.00,Example Pool Shop,yes,yes,FIN-2026-051,Initial summer stock
+RC-0003,2026-06-01,chemicals,consumption,SUP-002,Chemical consumption: dry_acid (600 g),600,g,4.80,Example Pool Shop,n/a,n/a,,Auto-logged from WL-0002
+RC-0004,2026-06-01,chemicals,consumption,SUP-001,Chemical consumption: liquid_chlorine_12_5pct (500 mL),500,mL,0.60,Example Pool Shop,n/a,n/a,,Auto-logged from WL-0004

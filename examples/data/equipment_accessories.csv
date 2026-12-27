@@ -1,0 +1,7 @@
+asset_id,asset_type,name,manufacturer,model,serial_number,status,power_watts,daily_runtime_hrs,purchase_date,warranty_expiry,replacement_cost,manual_path,notes
+EQ-001,equipment,Main Variable-Speed Circulation Pump,Generic Pump Co,VS-1100,SN-000101,active,1100,6.0,2024-09-01,2027-09-01,850.00,manuals/pump-vs1100.pdf,Runs medium speed 6 hrs/day
+EQ-002,equipment,Media Sand/Glass Filter,Generic Filter Co,MF-600,SN-000102,active,0,6.0,2024-09-01,2029-09-01,620.00,manuals/filter-mf600.pdf,Backwash when +70 kPa over clean baseline
+EQ-003,equipment,Copper/Silver Ioniser Unit,Generic Sanitiser Co,ION-30,SN-000103,active,45,6.0,2024-09-01,2026-07-10,1450.00,manuals/ioniser-30.pdf,Inspect electrodes monthly
+EQ-004,equipment,Inverter Pool Heat Pump,Generic Thermal Co,HP-12KW,SN-000104,standby,2200,0.0,2025-02-15,2028-02-15,2400.00,manuals/heatpump-12kw.pdf,Summer shoulder heating only
+ACC-001,accessory,Telescopic Pole & Nylon Wall Brush,Generic Pool Tools,PB-400,,active,0,0,2024-09-01,N/A,65.00,,Rinse after use
+ACC-002,accessory,Leaf Skimmer Net,Generic Pool Tools,SN-200,,active,0,0,2024-09-01,N/A,30.00,,Check mesh quarterly

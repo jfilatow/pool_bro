@@ -1,0 +1,5 @@
+budget_id,category,period,budget_cap,quote_benchmark,status,notes
+BUD-001,chemicals,annual,450.00,,active,Annual chemical consumables budget
+BUD-002,electricity,annual,800.00,,active,Inferred pump and heat pump electricity target
+BUD-003,parts,annual,350.00,,active,Seals O-rings and replacement cells
+BUD-004,service,annual,300.00,,active,Annual technician checkup reserve
